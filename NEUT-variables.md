@@ -50,7 +50,7 @@
 * 23: photo nuclear
 * 30: below tracking threshold
 
-`vtxscnd[nscndprt][3]` : Truth secondary vertex[cm]
+`vtxscnd[nscndprt][3]` : Truth secondary vertex [cm]
 
 `pscnd[nscndprt][3]` : Truth momentum of the secondary particle
 
