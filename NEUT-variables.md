@@ -54,5 +54,5 @@
 
 `pscnd[nscndprt][3]` : Truth momentum of the secondary particle
 
-`tscnd[nscndprt][3]` : Truth generated time of the secondary particle
+`tscnd[nscndprt]` : Truth generated time of the secondary particle
 
