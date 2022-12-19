@@ -14,6 +14,22 @@
 
 `Npvc` : Number of truth primary particles (**include intermediate particles**)
 
+`Iorgvc[Npvc]` : The serial number of the parent particle of the primary particle(start from 1). If it is 0, this particle is initial particle of the neutrino interaction.
+
+`Ichvc[Npvc]` : Flag of chasing at the following detector simulation (0 for not chase, 1 for chase). For example, initial particles have 0.
+
+`Iflvc[Npvc]` : Fate of the primary particle. The meaning of each number is shown below:
+* 0: determined later procedure (passed to secondary particle lists)
+* 1: decay to other particle
+* 2: escape from detector
+* 3: absorption
+* 4: charge exchange
+* 5: stop and cont consider in MC
+* 6: EM shower
+* 7: hadron production
+* 8: quasi-elastic scatter
+* 9: forward(elastic-like) scatter
+
 ***
 
 ## **Truth information of secondary particles (except with neutron captures)**
