@@ -48,7 +48,7 @@
 
 `iprntprt[nscndprt]` : PDG particle code of the parent particle of the secondary particle
 
-`iprntidx[nscndprt]` : The serial number of the parent particle of the secondary particle(start from 1). If it is 0, this particle is inherited from primary particles.
+`iprntidx[nscndprt]` : The serial number of the parent particle of the secondary particle(start from 1). If it is 0, this particle is inherited from primary particles.　In addition, if we have a negative value, it corresponds to the particle which is inherited from the primary particle list, and the (absolute)value means the serial number at the primary particle list.
 
 `ichildidx[nscndprt]` : The serial number of the first child particle of the secondary particle(start from 1). If it is 0, it means this particle does not have child particles.
 
