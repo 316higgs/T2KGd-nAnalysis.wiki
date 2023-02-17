@@ -10,6 +10,16 @@
 
 ## **Truth information specific with neutrino interactions**
 
+`mode` : Type of neutrino interaction:
+* 1: CCQE(1p1h)
+* 2-10: CC-2p2h (CCQE with nuclear correlation) 
+* 11: CC resonance(Delta++)
+* 12: CC resonance(Delta0)
+* 13: CC resonance(Delta+)
+* 16: CC coherent pi production
+* 21: CC multi-pi production
+* 27: CC diffractive pion production
+
 ***
 
 ## **Truth information of primary particles (include intermediate particles)**
